@@ -135,7 +135,7 @@ export default function AdminPage() {
                         </div>
                         <div>
                             <h1 className="font-black text-base">ADMIN PANEL IDN STORE</h1>
-                            <p className="text-xs text-zinc-400">by SYNTECH Digital • Kelompok 7 MPPL</p>
+                            <p className="text-xs text-zinc-400">by SYNTECH Digital</p>
                         </div>
                     </div>
 
@@ -196,7 +196,7 @@ export default function AdminPage() {
                         IDN STORE ADMIN PANEL <span className="text-[#E10600]">v1.0</span>
                     </h1>
                     <p className="text-xs text-zinc-400">
-                        Kelola Katalog Harian • Supported by SYNTECH Digital (Kelompok 7 MPPL)
+                        Kelola Katalog Harian • Supported by SYNTECH Digital
                     </p>
                 </div>
                 <div className="flex items-center gap-3">
@@ -343,10 +343,10 @@ export default function AdminPage() {
                                         <td className="p-3.5">
                                             <span
                                                 className={`text-[11px] font-bold px-2.5 py-1 rounded ${item.status === 'ready'
-                                                        ? 'bg-emerald-100 text-emerald-800'
-                                                        : item.status === 'sold'
-                                                            ? 'bg-red-100 text-red-700'
-                                                            : 'bg-zinc-200 text-zinc-700'
+                                                    ? 'bg-emerald-100 text-emerald-800'
+                                                    : item.status === 'sold'
+                                                        ? 'bg-red-100 text-red-700'
+                                                        : 'bg-zinc-200 text-zinc-700'
                                                     }`}
                                             >
                                                 {item.status.toUpperCase()}

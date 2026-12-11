@@ -8,7 +8,7 @@ import {
     X,
     CheckCircle2,
     ShieldCheck,
-    Instagram,
+    Camera,
     Play,
 } from 'lucide-react'
 
@@ -223,8 +223,8 @@ export default function HomePage() {
                                 key={cat}
                                 onClick={() => setSelectedCategory(cat)}
                                 className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition cursor-pointer ${selectedCategory === cat
-                                        ? 'bg-[#E10600] text-white shadow'
-                                        : 'bg-white text-zinc-700 border border-zinc-300 hover:border-zinc-900'
+                                    ? 'bg-[#E10600] text-white shadow'
+                                    : 'bg-white text-zinc-700 border border-zinc-300 hover:border-zinc-900'
                                     }`}
                             >
                                 {cat}
@@ -279,8 +279,8 @@ export default function HomePage() {
 
                                         <span
                                             className={`absolute top-3 right-3 text-[11px] font-extrabold px-2.5 py-1 rounded ${isSold
-                                                    ? 'bg-[#E10600] text-white'
-                                                    : 'bg-emerald-100 text-emerald-800 border border-emerald-300'
+                                                ? 'bg-[#E10600] text-white'
+                                                : 'bg-emerald-100 text-emerald-800 border border-emerald-300'
                                                 }`}
                                         >
                                             {isSold ? 'TERJUAL' : 'TERSEDIA / READY'}
@@ -319,8 +319,8 @@ export default function HomePage() {
                                                 target="_blank"
                                                 rel="noreferrer"
                                                 className={`inline-flex items-center gap-1.5 text-xs font-bold px-3.5 py-2 rounded-lg transition ${isSold
-                                                        ? 'bg-zinc-100 hover:bg-zinc-200 text-zinc-800 border border-zinc-300'
-                                                        : 'bg-[#16A34A] hover:bg-green-700 text-white'
+                                                    ? 'bg-zinc-100 hover:bg-zinc-200 text-zinc-800 border border-zinc-300'
+                                                    : 'bg-[#16A34A] hover:bg-green-700 text-white'
                                                     }`}
                                             >
                                                 <MessageCircle className="w-3.5 h-3.5" />
@@ -386,7 +386,7 @@ export default function HomePage() {
                                 <div className="flex items-center justify-between mb-3">
                                     <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase px-2.5 py-1 rounded bg-zinc-900 text-white">
                                         {item.platform === 'instagram' ? (
-                                            <Instagram className="w-3.5 h-3.5 text-pink-400" />
+                                            <Camera className="w-3.5 h-3.5 text-pink-400" />
                                         ) : (
                                             <Play className="w-3.5 h-3.5 text-cyan-400" />
                                         )}
