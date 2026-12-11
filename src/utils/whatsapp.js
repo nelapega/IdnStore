@@ -7,7 +7,7 @@ export function formatRupiah(angka) {
 }
 
 export function generateWhatsAppLink(phoneNumber, product = null) {
-    const cleanPhone = (phoneNumber || '6281234567890').replace(/[^0-9]/g, '')
+    const cleanPhone = (phoneNumber || '6289522809056').replace(/[^0-9]/g, '')
 
     if (!product) {
         const generalMsg =

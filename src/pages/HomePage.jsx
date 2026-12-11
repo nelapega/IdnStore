@@ -132,9 +132,6 @@ export default function HomePage() {
                             <MessageCircle className="w-4 h-4" />
                             Chat Admin WhatsApp
                         </a>
-                        <span className="text-[10px] text-zinc-400">
-                            by SYNTECH Digital • Kelompok 7 MPPL
-                        </span>
                     </div>
                 </div>
             </header>
@@ -186,20 +183,6 @@ export default function HomePage() {
                                 <span className="text-[#E10600] font-bold">FAST RESPONSE WA</span>
                             </div>
                         </div>
-                    </div>
-                </div>
-
-                {/* CALLOUT: KENAPA BUKAN E-COMMERCE */}
-                <div className="max-w-6xl mx-auto px-4 mt-12">
-                    <div className="bg-[#18181B] border-l-4 border-[#E10600] rounded-r-xl p-5">
-                        <h2 className="text-sm font-extrabold uppercase tracking-wider text-white">
-                            Kenapa Bukan E-Commerce?
-                        </h2>
-                        <p className="text-xs sm:text-sm text-zinc-300 mt-1">
-                            Kami menghadirkan konsep katalog galeri. Karena barang thrift hanya tersedia 1 per
-                            item (unique stock), transaksi dilakukan secara personal melalui WhatsApp admin agar
-                            kamu bisa memastikan foto detail dan kondisi barang sebelum membeli.
-                        </p>
                     </div>
                 </div>
             </section>
@@ -431,10 +414,6 @@ export default function HomePage() {
                         <p>WhatsApp: +{waNumber}</p>
                         <p>Instagram: {settings?.instagram_handle || '@idnstore.id'}</p>
                         <p>TikTok: {settings?.tiktok_handle || '@idnstore'}</p>
-                        <p className="pt-2 text-zinc-300">
-                            Mendukung SDG 8 (Pekerjaan Layak & Pertumbuhan Ekonomi UMKM) & SDG 9 (Inovasi &
-                            Infrastruktur Digital).
-                        </p>
                     </div>
 
                     <div className="flex flex-col justify-between">
@@ -443,10 +422,7 @@ export default function HomePage() {
                                 Designed & Developed by:
                             </div>
                             <div className="font-black text-sm text-white mt-0.5">
-                                SYNTECH Digital • Kelompok 7 MPPL
-                            </div>
-                            <div className="text-xs text-zinc-400 mt-0.5">
-                                Manajemen Proyek Perangkat Lunak
+                                SYNTECH Digital
                             </div>
                         </div>
                         <a
@@ -459,7 +435,7 @@ export default function HomePage() {
                 </div>
 
                 <div className="max-w-6xl mx-auto px-4 pt-6 text-center text-xs text-zinc-500">
-                    © 2026 IDN Store ID • Dikembangkan oleh SYNTECH Digital (Kelompok 7 MPPL).
+                    © 2026 IDN Store ID • Dikembangkan oleh SYNTECH Digital.
                 </div>
             </footer>
 
